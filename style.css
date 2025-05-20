@@ -9,3 +9,8 @@
 * {
     font-family: "InknutAntiqua-Regular", sans-serif;
 }
+
+nav a:hover {
+    font-weight: bold;
+    font-style: italic;
+}
