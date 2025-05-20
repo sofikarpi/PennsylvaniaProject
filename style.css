@@ -1,0 +1,11 @@
+
+@font-face {
+    font-family: "InknutAntiqua-Regular";
+    src: url("./fonts/InknutAntiqua-Regular.ttf");
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    font-family: "InknutAntiqua-Regular", sans-serif;
+}
