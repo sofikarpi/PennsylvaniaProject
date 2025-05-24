@@ -31,13 +31,13 @@ nav {
 #CoatofArms {
     width: 18vw;
     height: auto;
-    /* float: left; */
+    float: left;
 }
 
 .navbar ul {
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: space-around;
 }
 
 nav a:hover {
