@@ -1,16 +1,55 @@
 
 @font-face {
-    font-family: "InknutAntiqua-Regular";
+    font-family: "InknutAntiqua";
     src: url("./fonts/InknutAntiqua-Regular.ttf");
     font-weight: normal;
     font-style: normal;
 }
 
+@font-face {
+    font-family: "InknutAntiqua";
+    src: url("./fonts/InknutAntiqua-Bold.ttf");
+    font-weight: bold;
+    font-style: normal;    
+}
+
 * {
-    font-family: "InknutAntiqua-Regular", sans-serif;
+    font-family: "InknutAntiqua", sans-serif;
+    text-decoration: none;
+}
+
+header {
+    background-color: #072446;
+    color: white;
+    font-size: medium;
+}
+
+nav {
+    padding: 4vh 2vw;
+}
+
+#CoatofArms {
+    width: 18vw;
+    height: auto;
+    /* float: left; */
+}
+
+.navbar ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
 }
 
 nav a:hover {
-    font-weight: bold;
     font-style: italic;
+    font-weight: bold;
+}
+
+nav a:visited {
+    color: white;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
 }
