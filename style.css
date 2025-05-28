@@ -1,4 +1,3 @@
-
 @font-face {
     font-family: "InknutAntiqua";
     src: url("./fonts/InknutAntiqua-Regular.ttf");
@@ -18,38 +17,87 @@
     text-decoration: none;
 }
 
+* a:visited {
+    color: white;
+}
+
+* a:hover {
+    font-style: italic;
+}
+
 header {
     background-color: #072446;
     color: white;
-    font-size: medium;
+    font-size: .8rem;
+    margin: 0;
 }
 
 nav {
-    padding: 4vh 2vw;
+    overflow: hidden;
+}
+
+.logo {
+    float: left;    
+    margin: 2vh 0 2vh 4vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo p {
+    margin: 0;
+    font-size: .35rem;
+    color: rgb(211, 210, 237);
 }
 
 #CoatofArms {
-    width: 18vw;
+    width: 16vw;
     height: auto;
-    float: left;
+    margin: 0;
+}
+
+.navbar {
+    width: 600px;
+    margin: 3vh auto 0;
+}
+
+.navbar p {
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 3vh;
 }
 
 .navbar ul {
     display: flex;
     flex-direction: row;
     justify-content: space-around;
+    margin: 0;
 }
 
-nav a:hover {
+.navbar a:hover {
     font-style: italic;
     font-weight: bold;
-}
-
-nav a:visited {
-    color: white;
 }
 
 ul {
     list-style-type: none;
     padding-left: 0;
+}
+
+body {
+    margin: 0;
+}
+
+footer {
+    background-color: #072446;
+    padding: 2vh;
+}
+
+.footerMenu {
+    font-size: .6rem;
+}
+
+.footerMenu li {
+    line-height: 1.5;
 }
