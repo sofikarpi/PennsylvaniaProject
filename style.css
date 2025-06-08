@@ -101,21 +101,21 @@ body {
 
 .section2 {
     height: 100%;
-    margin: 2vh 18% 4vh 2vw;
-    padding: 1vh 8vw;
-    /* background-color: grey; */
+    margin: 2vh 4vw;
+    padding: 1vh 0 1vh 2vw;
+    /* background-color: rgb(255, 214, 250); */
 }
 
 table td {
     border: 1px solid grey;
-    width: 40vw;
+    width: 24vw;
     height: 40vh;
 }
 
 .aside {
     position: absolute;    
     top: 80vh;
-    right: 2vw;
+    right: 6vw;
     width: 12vw;
     height: 54%;
     padding: .5vh .5vw;
