@@ -141,25 +141,26 @@ table img {
     background-color: #072446;
     border-radius: 4px;    
     text-align: center;
+    line-height: 2rem;
     overflow: auto;
 }
 
 .aside a:hover {
     background-color: #153a65;    
     border-radius: 5px;    
-    padding: 0 4px;
 }
 
 .aside li a {
     display: block;
     font-size: 1.2rem;
-    margin: 2.2vh 0;
+    padding: 1.8vh 0;
 }
 
 #SidebarTitle {
     font-size: 1.8rem;
     line-height: 3rem;
-    margin-bottom: 2.4vh;
+    margin-top: 3vh;
+    margin-bottom: 3vh;
 }
 
 footer {
