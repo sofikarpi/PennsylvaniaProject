@@ -63,7 +63,7 @@ nav {
 
 .navbar p {
     color: #FFCE00;    
-    font-size: 3rem;
+    font-size: 2.6rem;
     text-shadow: 1px;
     display: flex;
     justify-content: center;
@@ -75,17 +75,21 @@ nav {
     flex-direction: row;
     justify-content: space-between;
     margin: 0;
+
 }
 
 .navbar a:hover {
     font-style: italic;
     font-weight: bold;
+    background-color: #153a65;    
+    border-radius: 5px;    
+    padding: 0 4px;
 }
 
 ul {
     list-style-type: none;
     padding-left: 0;
-    font-size: 1.8rem;
+    font-size: 1.4rem;
 }
 
 body {
@@ -132,11 +136,12 @@ table img {
     top: 78vh;
     right: 5vw;
     width: 13vw;
-    height: auto;
+    height: 102vh;
     padding: .5vh 1vw;
     background-color: #072446;
     border-radius: 4px;
     text-align: center;
+    overflow: scroll;
 }
 
 #SidebarTitle {
