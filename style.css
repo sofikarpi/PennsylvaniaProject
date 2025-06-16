@@ -9,7 +9,7 @@
     font-family: "InknutAntiqua";
     src: url("./fonts/InknutAntiqua-Bold.ttf");
     font-weight: bold;
-    font-style: normal;    
+    font-style: normal;
 }
 
 * {
@@ -108,7 +108,8 @@ body {
 }
 
 .section2 {
-    height: 104vh;
+    min-height: 104vh;
+    max-height: auto;
     margin: 2vh 4vw;
     padding: 1vh 0 1vh 2vw;
     /* background-color: rgb(255, 214, 250); */
@@ -158,17 +159,18 @@ table img {
 
 .aside {
     position: absolute;    
-    top: 64vh;
-    right: 3vw;
-    width: 14vw;
-    height: 100vh;
-    max-height: 100vh;
-    padding: .5vh 1vw 3vh;
+    top: 35%;
+    right: 3%;
+    width: 14%;
+    height: 30%;
+    min-height: 100vh;
+    max-height: 118vh;
+    padding: .5rem 1vw 3rem;
     background-color: #072446;
     border-radius: 4px;    
     text-align: center;
     line-height: 2rem;
-    overflow: auto;
+    overflow-y: auto;
 }
 
 .aside a:hover {
