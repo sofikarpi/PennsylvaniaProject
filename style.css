@@ -136,12 +136,12 @@ table img {
     top: 78vh;
     right: 5vw;
     width: 13vw;
-    height: 102vh;
-    padding: .5vh 1vw;
+    max-height: 110vh;
+    padding: .5vh 1vw 3vh;
     background-color: #072446;
     border-radius: 4px;
     text-align: center;
-    overflow: scroll;
+    overflow: auto;
 }
 
 #SidebarTitle {
