@@ -96,6 +96,10 @@ body {
     margin: 0;
 }
 
+.section1 a {
+    padding-bottom: 2vh;
+}
+
 #forestSunset {
     width: 100%;
     height: auto;
@@ -128,6 +132,28 @@ table img {
     height: auto;
     vertical-align: middle;
     border-radius: 4px;
+}
+
+.footnote {
+    position: absolute;
+    bottom: 0px;
+    right: 40px;
+    color: white;
+    font-size: 1rem;
+}
+
+.footnote:hover {
+    font-style: normal;
+    color: #FFCE00;
+}
+
+.refs {
+    margin-top: 6.8vh;
+    font-size: 0.8rem;
+}
+
+.refs a:visited {
+    color: black;
 }
 
 .aside {
