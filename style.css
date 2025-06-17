@@ -45,7 +45,7 @@ nav {
 }
 
 .logo p {
-    margin: 0 0 1vh 0;;
+    margin: 0 0 1% 0;;
     font-size: .9rem;
     color: rgb(211, 210, 237);
 }
@@ -59,15 +59,6 @@ nav {
 .navbar {
     width: 45vw;
     margin: 4vh auto 0;
-}
-
-.navbar p {
-    color: #FFCE00;    
-    font-size: 2.6rem;
-    text-shadow: 1px;
-    display: flex;
-    justify-content: center;
-    margin: 3vh 0 1vh;
 }
 
 .navbar ul {
@@ -85,6 +76,15 @@ nav {
     padding: 0 4px;
 }
 
+.navbar p {
+    color: #FFCE00;    
+    font-size: 2.6rem;
+    text-shadow: 1px;
+    display: flex;
+    justify-content: center;
+    margin: 2% 0 2%;
+}
+
 ul {
     list-style-type: none;
     padding-left: 0;
@@ -96,7 +96,7 @@ body {
     margin: 0;
 }
 
-.section1 a {
+.homeImage a {
     padding-bottom: 2vh;
 }
 
@@ -107,32 +107,46 @@ body {
     padding: 0;
 }
 
-.section2 {
+.homeTableContainer {
     min-height: 104vh;
     max-height: auto;
     margin: 2vh 4vw;
     padding: 1vh 0 1vh 2vw;
-    /* background-color: rgb(255, 214, 250); */
 }
 
-table {
+.homeTable {
     padding: 0;
     margin: 0;
     font-size: 1.2rem;
 }
 
-table td {
+.homeTable td {
     width: 24vw;
     height: auto;
     text-align: center;
     vertical-align: middle;
 }
 
-table img {
+.homeTable img {
     width: 90%;
     height: auto;
     vertical-align: middle;
     border-radius: 4px;
+}
+
+.cityDataSection {
+    background-color: pink;
+    display: flex;
+    height: auto;
+    margin: 2vh 24vw 2vh 4vw;
+    padding: 1vh 6%;    
+    justify-content: space-between;
+}
+
+.dataWrapper {
+    /* background-color: purple; */
+    text-align: center;
+    width: 10vw;
 }
 
 .footnote {
@@ -157,7 +171,14 @@ table img {
     color: black;
 }
 
-.aside {
+#SidebarTitle {
+    font-size: 1.8rem;
+    line-height: 3rem;
+    margin-top: 3vh;
+    margin-bottom: 3vh;
+}
+
+.homeAside {
     position: absolute;    
     top: 35%;
     right: 3%;
@@ -173,22 +194,123 @@ table img {
     overflow-y: auto;
 }
 
-.aside a:hover {
+.homeAside a:hover {
     background-color: #153a65;    
     border-radius: 5px;    
 }
 
-.aside li a {
+.homeAside li a {
     display: block;
     font-size: 1.2rem;
     padding: 1.8vh 0;
 }
 
-#SidebarTitle {
-    font-size: 1.8rem;
-    line-height: 3rem;
-    margin-top: 3vh;
-    margin-bottom: 3vh;
+.harrisburgAside {
+    position: absolute;    
+    top: 35%;
+    right: 3%;
+    width: 14%;
+    height: 30%;
+    min-height: 100vh;
+    max-height: 118vh;
+    padding: .5rem 1vw 3rem;
+    background-color: #072446;
+    border-radius: 4px;    
+    text-align: center;
+    line-height: 2rem;
+    overflow-y: auto;
+}
+
+.harrisburgAside a:hover {
+    background-color: #153a65;    
+    border-radius: 5px;    
+}
+
+.harrisburgAside li a {
+    display: block;
+    font-size: 1.2rem;
+    padding: 1.8vh 0;
+}
+
+.pittsburghAside {
+    position: absolute;    
+    top: 35%;
+    right: 3%;
+    width: 14%;
+    height: 30%;
+    min-height: 100vh;
+    max-height: 118vh;
+    padding: .5rem 1vw 3rem;
+    background-color: #072446;
+    border-radius: 4px;    
+    text-align: center;
+    line-height: 2rem;
+    overflow-y: auto;
+}
+
+.pittsburghAside a:hover {
+    background-color: #153a65;    
+    border-radius: 5px;    
+}
+
+.pittsburghAside li a {
+    display: block;
+    font-size: 1.2rem;
+    padding: 1.8vh 0;
+}
+
+.yorkAside {
+    position: absolute;    
+    top: 35%;
+    right: 3%;
+    width: 14%;
+    height: 30%;
+    min-height: 100vh;
+    max-height: 118vh;
+    padding: .5rem 1vw 3rem;
+    background-color: #072446;
+    border-radius: 4px;    
+    text-align: center;
+    line-height: 2rem;
+    overflow-y: auto;
+}
+
+.yorkAside a:hover {
+    background-color: #153a65;    
+    border-radius: 5px;    
+}
+
+.yorkAside li a {
+    display: block;
+    font-size: 1.2rem;
+    padding: 1.8vh 0;
+}
+
+.contactAside {
+    position: absolute;    
+    top: 35%;
+    right: 3%;
+    width: 14%;
+    height: 30%;
+    min-height: 100vh;
+    max-height: 118vh;
+    padding: .5rem 1vw 3rem;
+    background-color: #072446;
+    border-radius: 4px;    
+    text-align: center;
+    line-height: 2rem;
+    overflow-y: auto;
+}
+
+.contactAside a:hover {
+    background-color: #153a65;    
+    border-radius: 5px;    
+}
+
+.contactAside li a {
+    display: block;
+    font-size: 1.2rem;
+    padding: 1.8vh 0;
 }
 
 footer {
@@ -200,12 +322,8 @@ footer {
 .footerMenu {
     padding-left: 1vw;
     display: flex;
-}
-
-.footerMenu {
     line-height: 1.5;    
     font-size: 1.2rem;
-    display: flex;
     flex-direction: row;
     justify-content: center;
     gap: 2vw;
