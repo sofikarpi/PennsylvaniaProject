@@ -172,6 +172,7 @@ body {
 }
 
 #SidebarTitle {
+    color: white;
     font-size: 1.8rem;
     line-height: 3rem;
     margin-top: 3vh;
@@ -207,7 +208,7 @@ body {
 
 .harrisburgAside {
     position: absolute;    
-    top: 35%;
+    top: 44%;
     right: 3%;
     width: 14%;
     height: 30%;
@@ -234,7 +235,7 @@ body {
 
 .pittsburghAside {
     position: absolute;    
-    top: 35%;
+    top: 44%;
     right: 3%;
     width: 14%;
     height: 30%;
@@ -261,7 +262,7 @@ body {
 
 .yorkAside {
     position: absolute;    
-    top: 35%;
+    top: 44%;
     right: 3%;
     width: 14%;
     height: 30%;
@@ -288,7 +289,7 @@ body {
 
 .contactAside {
     position: absolute;    
-    top: 35%;
+    top: 20%;
     right: 3%;
     width: 14%;
     height: 30%;
@@ -311,6 +312,24 @@ body {
     display: block;
     font-size: 1.2rem;
     padding: 1.8vh 0;
+}
+
+#contactFormWrapper {
+    height: 80vh;
+    width: 14vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+#contactFormWrapper input, textarea {
+    margin-bottom: 2vh;
+}
+
+#collectInfoButton {
+    width: 5vw;
+    margin: 0 auto;
 }
 
 footer {

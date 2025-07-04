@@ -45,7 +45,25 @@
                 <li><a href="https://www.redfin.com/blog/what-is-pennsylvania-known-for/" target="_blank">what we're known for.</a></li>
                 <hr>
             </ul>
-        </aside>   
+        </aside>
+        <form action="#" method="post" onsubmit="return false" id="contactFormWrapper" autocomplete="on">
+            <label for="firstName">First Name:</label>
+            <input type="" id="firstName" name="firstName" required maxlength="40" autocomplete="given-name">
+
+            <label for="lastName">Last Name:</label>
+            <input type="" id="lastName" name="lastName" required maxlength="40" autocomplete="family-name">
+
+            <label for="email">Email:</label>
+            <input type="" id="email" name="email" required maxlength="80" autocomplete="email">
+
+            <label for="emailConfirm">Confirm Email:</label>
+            <input type="" id="emailConfirm" name="emailConfirm" required maxlength="80">
+
+            <label for="question">Message:</label>
+            <textarea id="question" name="question" rows="6" cols="30" placeholder="Optional question here..."></textarea>
+
+            <button type="button" id="collectInfoButton">Submit</button>
+        </form>
     </main>  
     <footer>
         <section class="footerMenu">
