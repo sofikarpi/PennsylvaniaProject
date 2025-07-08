@@ -1,20 +1,18 @@
 @font-face {
     font-family: "InknutAntiqua";
-    src: url("./fonts/InknutAntiqua-Regular.ttf");
+    src: url("./fonts/InknutAntiqua-Light.ttf");
     font-weight: normal;
     font-style: normal;
 }
 
-@font-face {
-    font-family: "InknutAntiqua";
-    src: url("./fonts/InknutAntiqua-Bold.ttf");
-    font-weight: bold;
-    font-style: normal;
-}
 
 * {
     font-family: "InknutAntiqua", sans-serif;
     text-decoration: none;
+}
+
+* a {
+    color: white;
 }
 
 * a:visited {
@@ -70,7 +68,6 @@ nav {
 
 .navbar a:hover {
     font-style: italic;
-    font-weight: bold;
     background-color: #153a65;    
     border-radius: 5px;    
     padding: 0 4px;
