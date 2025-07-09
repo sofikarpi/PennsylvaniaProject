@@ -138,10 +138,18 @@ body {
     margin: 2vh 24vw 2vh 4vw;
     padding: 1vh 6%;    
     justify-content: space-between;
+    flex-wrap: wrap;
+    column-gap: 6vw;
 }
 
-.dataWrapper {
-    /* background-color: purple; */
+.DataPiece img {
+    background-color: aqua;
+    height: auto;
+    width: 8vw;
+}
+
+.DataPiece h3, .DataPiece p {
+    background-color: purple;
     text-align: center;
     width: 10vw;
 }
