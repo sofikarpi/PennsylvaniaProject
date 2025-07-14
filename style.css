@@ -135,23 +135,34 @@ body {
     background-color: #1e65702a;
     display: flex;
     height: auto;
-    margin: 2vh 24vw 2vh 4vw;
+    margin: 2vh 22vw 2vh 2vw;
     padding: 1vh 6%;    
-    justify-content: space-between;
+    justify-content: center;
     flex-wrap: wrap;
-    column-gap: 6vw;
+    gap: 4px;
+}
+
+.DataPiece {
+    background-color: white;
+    width: 14vw;
+    height: auto;
+    box-shadow: 0px 0px 4px 0.2px #b6b6b6;
 }
 
 .DataPiece img {
-    background-color: aqua;
     height: auto;
     width: 8vw;
+    margin: 0 auto;
+    display: flex;
+    flex-display: column;
 }
 
 .DataPiece h3, .DataPiece p {
     background-color: purple;
     text-align: center;
-    width: 10vw;
+    display: inline-block;
+    padding: 1vh 0;
+    margin: 0 auto;
 }
 
 .footnote {
