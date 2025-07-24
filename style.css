@@ -158,7 +158,6 @@ body {
     width: 5.5vw;
     margin: 0 auto;
     display: flex;
-    flex-display: column;
     position: relative;
     top: -50px;
 }
@@ -256,8 +255,14 @@ body {
     padding: 1.8vh 0;
 }
 
+.cityImagesGrid {
+    display: flex;
+    margin: 2vh 30vw 2vh 2vw;
+    gap:
+}
+
 .harrisburgImage {
-    width: 10vw;
+    width: 18vw;
     height: auto;
 }
 
