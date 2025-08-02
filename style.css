@@ -5,7 +5,6 @@
     font-style: normal;
 }
 
-
 * {
     font-family: "InknutAntiqua", sans-serif;
     text-decoration: none;
@@ -55,11 +54,12 @@ nav {
 }
 
 .navbar {
-    width: 45vw;
+    width: 55vw;
     margin: 4vh auto 0;
 }
 
 .navbar ul {
+    font-size: 2rem;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -132,15 +132,16 @@ body {
 }
 
 .cityDataSection {
-    background-color: #1e65702a;
+    background-color: #013A67;
     display: flex;
     height: auto;
-    margin: 2vh 22vw 2vh 2vw;
-    padding: 14vh 6%;
+    margin: 8vh 0 1vh 0;
+    padding: 9vh 20vw 9vh 0;
     justify-content: center;
     flex-wrap: wrap;
     gap: 1vw;
     line-height: .8;
+    border-radius: 4px;
 }
 
 .DataPiece {
@@ -150,7 +151,7 @@ body {
     width: 14vw;
     height: auto;
     box-shadow: 0px 0px 4px 0.2px #b6b6b6;
-    padding: 0 .5vw;
+    /* padding: 0 .5vw; */
 }
 
 .DataPiece img {
@@ -163,27 +164,98 @@ body {
 }
 
 .DataPiece h3, .DataPiece p {
+    font-size: 1rem;
     text-align: center;
+    color: white;
     display: inline-block;
     padding: 1vh 0;
     margin: 0 auto;
     position: relative;
     top: -30px;
+    line-height: 20px;
+    z-index: 1;
 }
 
-.footnote {
-    position: absolute;
-    bottom: 0px;
-    right: 40px;
-    color: white;
-    font-size: 1rem;
+.cityImagesGrid {
+    position: relative;
+    width: 1800px;
+    height: auto;
+    display: flex;
+    margin: 8vh 0 8vh 3vw; 
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: start;
 }
 
-.footnote:hover {
-    font-style: normal;
-    color: #FFCE00;
+.cityImage {
+    position: relative;
+    width: 600px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 4px;
 }
 
+#harrisburgImage1 {
+    position: relative;
+    z-index: 5;
+}
+
+#harrisburgImage2 {
+    margin-left: -9vw;
+    position: relative;
+    z-index: 4;
+    top: 10px;
+}
+
+#harrisburgImage3 {
+    margin-left: -9vw;  
+    position: relative;  
+    z-index: 3;
+    top: 20px;
+}
+
+#harrisburgImage4 {
+    margin-left: -9vw;
+    position: relative;
+    z-index: 2;
+    top: 30px;
+}
+
+#harrisburgImage1:hover {
+    position: relative;
+    z-index: 10;
+    transform: scale(1.3);
+    filter: brightness(1.5);
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+#harrisburgImage2:hover {
+    position: relative;
+    z-index: 100;
+    transform: scale(1.3);
+    filter: brightness(1.4);
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+#harrisburgImage3:hover {
+    position: relative;
+    z-index: 100;
+    transform: scale(1.3);
+    filter: brightness(1.5);
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+#harrisburgImage4:hover {
+    position: relative;
+    z-index: 100;
+    transform: scale(1.3);
+    filter: brightness(1.6);
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
 .refs {
     margin-top: 6.8vh;
     font-size: 0.8rem;
@@ -230,12 +302,12 @@ body {
 
 .harrisburgAside {
     position: absolute;    
-    top: 31%;
+    top: 18%;
     right: 3%;
     width: 14%;
     height: 30%;
-    min-height: 90vh;
-    max-height: 108vh;
+    min-height: 103vh;
+    max-height: 118vh;
     padding: .5rem 1vw 3rem;
     background-color: #072446;
     border-radius: 4px;    
@@ -246,7 +318,7 @@ body {
 
 .harrisburgAside a:hover {
     background-color: #153a65;    
-    border-radius: 5px;    
+    border-radius: 5px;
 }
 
 .harrisburgAside li a {
@@ -255,24 +327,13 @@ body {
     padding: 1.8vh 0;
 }
 
-.cityImagesGrid {
-    display: flex;
-    margin: 2vh 30vw 2vh 2vw;
-    gap:
-}
-
-.harrisburgImage {
-    width: 18vw;
-    height: auto;
-}
-
 .pittsburghAside {
     position: absolute;    
-    top: 31%;
+    top: 18%;
     right: 3%;
     width: 14%;
     height: 30%;
-    min-height: 100vh;
+    min-height: 103vh;
     max-height: 118vh;
     padding: .5rem 1vw 3rem;
     background-color: #072446;
@@ -295,11 +356,11 @@ body {
 
 .yorkAside {
     position: absolute;    
-    top: 31%;
+    top: 18%;
     right: 3%;
     width: 14%;
     height: 30%;
-    min-height: 100vh;
+    min-height: 103vh;
     max-height: 118vh;
     padding: .5rem 1vw 3rem;
     background-color: #072446;
@@ -379,4 +440,17 @@ footer {
     flex-direction: row;
     justify-content: center;
     gap: 2vw;
+}
+
+.footnote {
+    position: absolute;
+    bottom: 0px;
+    right: 40px;
+    color: white;
+    font-size: 1rem;
+}
+
+.footnote:hover {
+    font-style: normal;
+    color: #FFCE00;
 }
