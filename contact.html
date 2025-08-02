@@ -27,6 +27,9 @@
         </nav>     
     </header>     
     <main>
+        <section class="homeImage" style="position: relative;">
+            <img src="./images/lera-kogan-m-yaQsVEPH8-unsplash.jpg" alt="forest sunset in Pennsylvania" id="forestSunset">
+        </section>
         <aside class="contactAside">
             <ul>
                 <li id="SidebarTitle">Learn More<br> about Pennsylvania!<br></li>
@@ -48,22 +51,34 @@
             </ul>
         </aside>
         <form action="#" method="post" onsubmit="return false" id="contactFormWrapper" autocomplete="on">
-            <label for="firstName">First Name:</label>
-            <input type="" id="firstName" name="firstName" required maxlength="40" autocomplete="given-name">
+            <div id="formTitle">Send your Inquiries here >>></div>
+            <div id="formFieldsContainer">
+                <div id="nameFields">
+                    <div id="firstNameWrapper">
+                        <label for="firstName">First Name:</label>
+                        <input id="firstName" name="firstName" required maxlength="40" autocomplete="given-name">
+                    </div>
+                    <div id="lastNameWrapper">
+                        <label for="lastName">Last Name:</label>
+                        <input id="lastName" name="lastName" required maxlength="40" autocomplete="family-name">
+                    </div>  
+                </div>
+                <div id="emailFields">
+                    <div id="emailWrapper">
+                        <label for="email">Email:</label>
+                        <input id="email" name="email" required maxlength="80" autocomplete="email">
+                    </div>
+                    <div id="confirmEmailWrapper">
+                        <label for="emailConfirm">Confirm Email:</label>
+                        <input id="emailConfirm" name="emailConfirm" required maxlength="80">
+                    </div>
+                </div>
 
-            <label for="lastName">Last Name:</label>
-            <input type="" id="lastName" name="lastName" required maxlength="40" autocomplete="family-name">
+                <label for="question">Message:</label>
+                <textarea id="question" name="question" rows="6" cols="53" placeholder="Your question here..."></textarea>
 
-            <label for="email">Email:</label>
-            <input type="" id="email" name="email" required maxlength="80" autocomplete="email">
-
-            <label for="emailConfirm">Confirm Email:</label>
-            <input type="" id="emailConfirm" name="emailConfirm" required maxlength="80">
-
-            <label for="question">Message:</label>
-            <textarea id="question" name="question" rows="6" cols="30" placeholder="Optional question here..."></textarea>
-
-            <button type="button" id="collectInfoButton">Submit</button>
+                <button type="button" id="collectInfoButton">Submit</button>
+            </div>
         </form>
     </main>  
     <footer>
